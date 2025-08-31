@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "baseUrl": "src",
+    "paths": {
+      "@components/*": ["components/*"],
+      "@context/*": ["context/*"],
+      "@ui/*": ["components/ui/*"],
+      "@lib/*": ["lib/*"],
+      "@scripts/*": ["scripts/*"],
+      "@abi/*": ["abi/*"]
+    }
+  },
+  "include": ["src"]
+}
